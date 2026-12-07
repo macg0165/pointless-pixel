@@ -850,6 +850,12 @@ a:hover {
   transition: transform 160ms ease;
 }
 
+.accordion-trigger:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: -3px;
+    background-color: var(--bg-subtle);
+}
+
 .accordion-trigger:focus-visible .accordion-icon {
     outline: 3px solid #1E40AF;
     outline-offset: 4px;
