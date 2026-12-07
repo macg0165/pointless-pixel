@@ -219,6 +219,7 @@ svg {
   background-color: #1E293B;
   border-color: var(--ink-on-dark-muted);
   text-decoration: underline;
+  color: #F8FAFC; 
 }
 
 .nav-link[aria-current="page"] {
